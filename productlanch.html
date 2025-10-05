@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Product Launch</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    margin: 0; padding: 0;
+    background: #fff8f0;
+    color: #333;
+  }
+
+.imge{
+    position: relative;
+    width: 100%;
+    height:600px;
+    overflow: hidden;
+}
+.imge::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-size: cover;
+    background-position: center;
+    animation: backgroundchange 15s infinite;
+    z-index: -2;
+}
+@keyframes backgroundchange{
+    0%{background-image: url('https://www.eventplus.co.in/wp-content/uploads/2024/01/DSC_2883-Copy.jpg')}
+    33%{background-image: url('https://th.bing.com/th/id/OIP.jaiQ-A5rKXMHzKCC9_qVkAAAAA?rs=1&pid=ImgDetMain');}
+    66%{background-image: url('https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2023/Aug/H20230804136262.JPG');}
+    100%{background-image: url('https://media.telanganatoday.com/wp-content/uploads/2021/04/MassMutual.jpg');}
+}
+  .center-section {
+    max-width: 900px;
+    margin: 40px auto;
+  }
+
+  .section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    gap: 20px;
+  }
+
+
+  .section:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+
+  .section img {
+    width: 45%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .section .text {
+    width: 50%;
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+
+
+  .products {
+    background: #f6e8e1;
+    padding: 40px 20px;
+  }
+
+  .products h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: 'Georgia', serif;
+    color: #a0522d;
+  }
+
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .product-item {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(160,82,45,0.2);
+    text-align: center;
+    padding-bottom: 15px;
+  }
+
+  .product-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .product-item p {
+    margin: 12px 0 0;
+    font-weight: bold;
+    color: #7a4a25;
+  }
+</style>
+</head>
+<body>
+<div class="imge"></div>
+
+
+<div class="center-section">
+  <div class="section">
+    <div class="text">
+      <h2>Product Launch</h2>
+      <p>Elevate Your Product Launch with Event Plus Management
+
+        At Event Plus Management, we specialize in orchestrating product launches that captivate your target audience and leave a lasting impression. With our blend of creative conceptualization, cutting-edge technology, and meticulous execution, we ensure your new product makes a grand entrance into the market.
+        </p>
+    </div>
+    <img src="https://www.eventplus.co.in/wp-content/uploads/2024/01/DSC_2883-Copy.jpg" alt="Product launch" />
+  </div>
+
+  <div class="section">
+    <div class="text">
+      <h2>Why Us</h2>
+      <p>Tailored Launch Strategies: Our customized approach means your product launch is crafted specifically for your product and target audience.
+
+        Innovative Technology and Creative Execution: We leverage the latest technology and creative strategies to showcase your product innovatively and engagingly.
+       
+        Expert Team: Our team of experts in event planning, technology, and marketing work seamlessly to deliver a product launch that exceeds expectations.
+       
+        Nationwide Service: With the capability to manage events across India, we ensure consistent quality and execution, no matter the location.
+        </p>
+    </div>
+    <img src="https://bikeindia.in/wp-content/uploads/2022/01/2022-Honda-CB300R-India-launch-price-specs.jpg" alt="Why Us" />
+  </div>
+
+  <div class="section">
+    <div class="text">
+      <h2>Event Conceptualization & Planning</h2>
+      <p>Event Conceptualization & Planning is the creative and strategic process of bringing an idea to life by defining its purpose, theme, and logistics. It involves meticulous coordination of resources, budgeting, scheduling, and execution to ensure a seamless and memorable experience</p>
+    </div>
+    <img src="https://www.raniaghandour.com/wp-content/uploads/2024/01/Event-Conceptualization-and-Execution.jpg" alt="Event Conceptualization & Planning" />
+  </div>
+
+  <div class="section">
+    <div class="text">
+      <h2>Venue Selection and Branding</h2>
+      <p>Venue Selection and Branding go hand in hand to create the perfect atmosphere and identity for an event. Choosing the right location enhances the experience, while strategic branding ensures a cohesive and memorable impression</p>
+    </div>
+    <img src="https://universe-control.com/wp-content/uploads/2020/05/collage-bild3.jpg" alt="Venue Selection and Branding" />
+  </div>
+</div>
+
+
+<section class="products">
+  <h2>Product Launch Services</h2>
+  <div class="product-grid">
+    <div class="product-item">
+      <img src="https://cdn.encoreglobal.com/wp-content/uploads/sites/5/2022/07/25111902/Event-Production-Melbourne.jpg" alt="Advanced Audio-Visual Displays" />
+      <p>Advanced Audio-Visual Displays</p>
+    </div>
+    <div class="product-item">
+      <img src="https://thegoeventgroup.com/wp-content/uploads/2020/02/3x2-Videographer.jpg" alt="Photography and Videography"/>
+      <p>Photography and Videography</p>
+    </div>
+    <div class="product-item">
+      <img src="https://th.bing.com/th/id/OIP.t8tjfuJ3hTBfPx560hDWuwHaE_?rs=1&pid=ImgDetMain" alt="Sponsor Booths and Branding"/>
+      <p>Sponsor Booths and Branding</p>

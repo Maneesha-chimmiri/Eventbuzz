@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         nav {
+       position: fixed;
+      top: 0%;
+      left: 0%;
+      right: 0%; 
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 14px 24px;
+      color: black;
+      border-bottom: 1px solid lightgray;
+    }
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+      font-family: 'Pacifico', cursive;
+      color: deeppink;
+    }
+    ul.nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      font-size: 16px;
+    }
+    ul.nav-links > li {
+      position: relative;
+    }
+    ul.nav-links li a {
+      text-decoration: none;
+      color: black;
+      padding: 8px 12px;
+    }
+    ul.nav-links li a:hover{
+      background-color: pink;
+      text-decoration: underline;
+    }
+
+    </style>
+</head>
+<body>
+    <nav>
+  <div class="logo">Event Buzz</div>
+  <ul class="nav-links" >
+    <li><a href="home.html" target="mainframe">Home</a></li>
+    <li><a href="about.html"target="mainframe">About Us</a></li>
+    <li><a href="gallery.html"target="mainframe">Gallery</a></li>
+    <li><a href="contact.html"target="mainframe">Contact Us</a></li>
+  </ul>
+</nav>
+</body>
+</html>

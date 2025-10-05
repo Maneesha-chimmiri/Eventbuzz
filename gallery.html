@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Event Categories</h1>
+    <p>Select a category to explore our designs.</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showCategory('wedding_Decor')">Wedding Decor</a>
+    <a href="#" onclick="showCategory('Wedding_Management')">Wedding Management</a>
+    <a href="#" onclick="showCategory('Conference_Metting')">Conference Metting</a>
+    <a href="#" onclick="showCategory('Product_Launch')">Product Launch</a>
+     <a href="#" onclick="showCategory('Birthday')">Birthday</a>
+  </nav>
+
+  <section class="gallery" id="wedding_Decor"></section>
+   <section class="gallery" id="Wedding_Management"></section>
+  <section class="gallery" id="Conference_Metting"></section>
+  <section class="gallery" id="Product_Launch"></section>
+  <section class="gallery" id="Birthday"></section>
+
+  <div id="registerForm">
+    <h3>Register for <span id="designName"></span></h3>
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <input type="date" id="date" placeholder="enter the date" required>
+    <textarea id="message" placeholder="Describe your preferences..." rows="5" required></textarea>
+    <button onclick="submitForm()">Submit Registration</button>
+  </div>
+
+  <section id="contactSection">
+    <h3>Didn’t like the designs? Contact Us!</h3>
+    <p>Let us know what you're looking for, and we'll create something special for you.</p>
+    <input type="text" id="contactName" placeholder="Your Name">
+    <input type="email" id="contactEmail" placeholder="Your Email">
+    <textarea id="contactMessage" rows="5" placeholder="Your Message..."></textarea>
+    <button onclick="submitContact()">Send Message</button>
+  </section>
+</body>
+</html>

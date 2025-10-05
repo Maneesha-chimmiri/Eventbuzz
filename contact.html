@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+   
+    .top-section {
+      background-color:rgb(240, 95, 116);
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .top-section h1 {
+      font-size: 2em;
+      line-height: 1.5;
+    }
+
+   
+    .form-section {
+      padding: 40px 20px;
+      text-align: center;
+      background-color: #fafafa;
+    }
+
+    .form-section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    button {
+      padding: 12px;
+      font-size: 16px;
+      background-color: #ff3b9d;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #e052a0;
+    }
+
+    
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      background-color:black;
+      padding: 30px 20px;
+      text-align: left;
+      color: white;
+    }
+
+    .footer-column {
+      flex: 1;
+      min-width: 250px;
+      padding: 10px;
+    }
+
+    .footer-column h3 {
+      font-size: 1.2em;
+      margin-bottom: 10px;
+    }
+
+    .footer-column p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    a {
+      color: #333;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .footer {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .footer-column {
+        padding: 20px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+ 
+  <div class="top-section">
+    <h1>We’d love to hear from you.<br>Connect for collaboration and projects.</h1>
+  </div>
+
+
+  <div class="form-section">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <input type="tel" name="phone" placeholder="Your Phone Number" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  
+  <div class="footer">
+    
+    <div class="footer-column">
+      <h3>Contact Us</h3>
+      <p>We are here to answer any question you may have.</p>
+    </div>
+
+    <div class="footer-column" style="text-align: center;">
+      <h3>Address</h3>
+      <p>V1, Gala No. 24, Mehra Industrial Estate,<br>
+      Andheri – Kurla Road, Near DSK Madhuban,<br>
+      Opp. Sakinaka Telephone Exchange,<br>
+      Sakinaka, Andheri (E), Mumbai – 400 072.</p>
+    </div>
+
+    <div class="footer-column" style="text-align: right;">
+      <h3>Connect</h3>
+      <p>Email: <a href="mailto:eventbuzz@event.co.in">eventbuzz@event.co.in</a><br>
+      Phone: 9820520566 / 9820039162</p>
+    </div>
+  </div>
+
+</body>
+</html>

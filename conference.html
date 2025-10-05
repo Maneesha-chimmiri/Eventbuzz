@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wedding Page</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    margin: 0; padding: 0;
+    background: #fff8f0;
+    color: #333;
+  }
+
+.imge{
+    position: relative;
+    width: 100%;
+    height:600px;
+    overflow: hidden;
+}
+.imge::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-size: cover;
+    background-position: center;
+    animation: backgroundchange 15s infinite;
+    z-index: -2;
+}
+@keyframes backgroundchange{
+    0%{background-image: url('https://www.eventplus.co.in/wp-content/uploads/2023/12/image-31.png');}
+    33%{background-image: url('https://th.bing.com/th/id/OIP.j3tz0NdKUSnQgvTD62aDPwHaE8?w=2560&h=1707&rs=1&pid=ImgDetMain');}
+    75%{background-image: url('https://tse3.mm.bing.net/th?id=OIP.RMFL-NqY_kVkAB3860PU3QAAAA&pid=Api&P=0&h=180');}
+    100%{background-image: url('https://tse1.mm.bing.net/th?id=OIP.jmmhv69g9LzgdDreSYZ21wHaEO&pid=Api&P=0&h=180');}
+       }
+
+
+ 
+  .center-section {
+    max-width: 900px;
+    margin: 40px auto;
+  }
+
+  .section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    gap: 20px;
+  }
+
+ 
+  .section:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+
+  .section img {
+    width: 45%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .section .text {
+    width: 50%;
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+
+
+  .madapams {
+    background: #f6e8e1;
+    padding: 40px 20px;
+  }
+
+  .madapams h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: 'Georgia', serif;
+    color: #a0522d;
+  }
+
+  .madapam-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .madapam-item {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(160,82,45,0.2);
+    text-align: center;
+    padding-bottom: 15px;
+  }
+
+  .madapam-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .madapam-item p {
+    margin: 12px 0 0;
+    font-weight: bold;
+    color: #7a4a25;
+  }
+</style>
+</head>
+<body>
+<div class="imge"></div>
+
+
+<div class="center-section">
+  <div class="section">
+    <div class="text">
+      <h2>conference Management</h2>
+      <p>Conceptualize, Execute, and Engage with Event Plus Management
+
+At Event Plus Management, we specialize in creating and managing highly engaging and impactful conferences. With over 25 years of experience, our expertise in event conceptualization, state-of-the-art technical support, and comprehensive participant management ensures your conference stands out.
+</p>
+    </div>
+    <img src="https://www.eventplus.co.in/wp-content/uploads/2023/12/image-31.png" >
+  </div>
+
+  <div class="section">
+    <div class="text">
+      <h2>Why Us?</h2>
+      <p>25 Years of Expertise: Leverage our extensive experience and in-depth industry knowledge for your conference.
+Comprehensive In-House Services: From audio-visual equipment to stage setups and participant management, our in-house capabilities ensure consistency and quality.
+Customized Solutions: Tailored services to meet your unique needs, ensuring your conference reflects your brand and message.
+Pan-India Service: Our nationwide reach allows us to cater to your event needs across India, ensuring the same high-quality service wherever your conference takes place.
+</p>
+    </div>
+    <img src="https://th.bing.com/th/id/OIP.j3tz0NdKUSnQgvTD62aDPwHaE8?w=2560&h=1707&rs=1&pid=ImgDetMain" />
+  </div>
+
+  
+
+
+<section class="madapams">
+  <h2>conference Management Services</h2>
+  <div class="madapam-grid">
+    <div class="madapam-item">
+      <img src="https://tse3.mm.bing.net/th?id=OIP.RMFL-NqY_kVkAB3860PU3QAAAA&pid=Api&P=0&h=180">
+      <p>Event Conceptualization and Theme Development</p>
+    </div>
+    <div class="madapam-item">
+      <img src="https://tse1.mm.bing.net/th?id=OIP.YveKdWKVtcDl2tXbPE9z7AHaEd&pid=Api&P=0&h=180">
+      <p>Registration and Welcome</p>
+    </div>
+    <div class="madapam-item">
+      <img src="https://tse1.mm.bing.net/th?id=OIP.jmmhv69g9LzgdDreSYZ21wHaEO&pid=Api&P=0&h=180">
+      <p>Stage Setup and Technical Aspects
+</p>
+    </div>
+     <div class="madapam-item">
+      <img src="https://tse4.mm.bing.net/th?id=OIP.GukK1vtHyZ7GuA1YXACphAAAAA&pid=Api&P=0&h=180">
+      <p>anpower and Entertainment</p>
+    </div>
+     <div class="madapam-item">
+      <img src="https://tse1.mm.bing.net/th?id=OIP.Pd6MJ-wYAW0j2TFWglE6UAHaDj&pid=Api&P=0&h=180">
+      <p>Hybrid and Virtual Event Capabilities</p>
+    </div>
+      <div class="madapam-item">
+      <img src="https://tse4.mm.bing.net/th?id=OIP.6K3zP6Ap8_etZJlhjQi6VQHaE7&pid=Api&P=0&h=180">
+      <p>Speaker Arrangements and Sponsor Branding</p>
+    </div>
